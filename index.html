@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Travel & Tourism</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Explore The World</h1>
+    <p>Your Travel & Tourism Partner</p>
+</header>
+
+<nav>
+    <a href="#places">Tourist Places</a>
+    <a href="#packages">Packages</a>
+    <a href="#plan">Plan Your Trip</a>
+</nav>
+
+<section id="places">
+    <h2>Popular Tourist Places</h2>
+    <div class="card-container">
+        <div class="card">
+            <h3>Paris</h3>
+            <p>The city of love and lights.</p>
+        </div>
+        <div class="card">
+            <h3>Dubai</h3>
+            <p>Luxury, desert safari & skyscrapers.</p>
+        </div>
+        <div class="card">
+            <h3>Bali</h3>
+            <p>Beaches, temples & nature.</p>
+        </div>
+    </div>
+</section>
+
+<section id="packages">
+    <h2>Travel Packages</h2>
+    <ul>
+        <li>Paris – 5 Days – $1200</li>
+        <li>Dubai – 4 Days – $900</li>
+        <li>Bali – 6 Days – $1500</li>
+    </ul>
+</section>
+
+<section id="plan">
+    <h2>Plan Your Trip</h2>
+    <form id="travelForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="text" id="destination" placeholder="Destination" required>
+        <input type="date" id="date" required>
+        <button type="submit">Submit</button>
+    </form>
+
+    <h3>Your Planned Trips</h3>
+    <ul id="tripList"></ul>
+</section>
+
+<footer>
+    <p>© 2026 Travel & Tourism Website</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
